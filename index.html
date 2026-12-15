@@ -1,78 +1,190 @@
 <!DOCTYPE html>
-<html lang="en">
-<link rel="stylesheet" href="styles.css">
-<link rel="icon" href="favicon.svg">
-
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Dev rafael</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rafael Dos Santos Alves — Desenvolvedor Backend .NET | C# | APIs REST | SQL">
+    <title>Rafael Alves — Desenvolvedor Backend .NET</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="favicon.svg">
 </head>
-<body class="body" style="display: flex;justify-content: space-around">
-<header id="left-side">
-    <h1>Rafael Alves</h1>
-    <h2>Estudante de Análise de Sistemas</h2>
-    <p>Eu sou estudante em busca de entrar <br>
-        na carreira de desenvolvedor de sistemas</p>
-   <nav>
-        <div class="indice">
-            <div class="linha"></div>
-            <h3 class="topico"><a id="indiceSobre" class="anchor" href="#sobre">Sobre</a></h3></div>
-        <div class="indice">
-            <div class="linha"></div>
-            <h3 class="topico"><a id="indiceExp" class="anchor" href="#experiencias">Experiências</a></h3></div>
-        <div class="indice">
-            <div class="linha"></div>
-            <h3 class="topico"><a id="indiceProj" class="anchor" href="#projetos">Projetos</a></h3></div>
-    </nav>
-    <nav>
+<body class="body">
+    <header id="left-side">
+        <div class="profile">
+            <h1>Rafael Alves</h1>
+            <h2>Desenvolvedor Backend .NET</h2>
+            <p class="subtitle">C# · APIs REST · SQL</p>
+            <p class="intro">
+                Desenvolvedor Backend com foco em <strong>.NET</strong>, integrações de
+                <strong>APIs</strong> e processamento <strong>assíncrono</strong>.
+                Construo sistemas confiáveis, escaláveis e de fácil manutenção.
+            </p>
+            <p class="location">Limeira, SP · (19) 98977-3814</p>
+            <a class="email" href="mailto:rafasantosalves2013@gmail.com">rafasantosalves2013@gmail.com</a>
+        </div>
+
+        <nav class="toc">
+            <a id="indiceSobre" class="indice" href="#sobre">
+                <span class="linha"></span><h3 class="topico">Sobre</h3>
+            </a>
+            <a id="indiceExp" class="indice" href="#experiencias">
+                <span class="linha"></span><h3 class="topico">Experiências</h3>
+            </a>
+            <a id="indiceProj" class="indice" href="#projetos">
+                <span class="linha"></span><h3 class="topico">Projetos</h3>
+            </a>
+            <a id="indiceSkills" class="indice" href="#habilidades">
+                <span class="linha"></span><h3 class="topico">Habilidades</h3>
+            </a>
+            <a id="indiceCert" class="indice" href="#certificacoes">
+                <span class="linha"></span><h3 class="topico">Certificações</h3>
+            </a>
+        </nav>
+
         <ul id="list-sites">
             <li>
-                <a href="https://github.com/Rafael-dev2/"><img class="icone" src="./images/github.svg"></a>
+                <a href="https://github.com/Rafael-dev2" aria-label="GitHub">
+                    <img class="icone" src="./images/github.svg" alt="GitHub">
+                </a>
             </li>
             <li>
-                <a href="https://www.linkedin.com/in/rafael-dos-santos-alves-b2196125a/"><img class="icone" src="./images/linkedin.svg"></a>
+                <a href="https://www.linkedin.com/in/rafael-dos-santos-alves-b2196125a/" aria-label="LinkedIn">
+                    <img class="icone" src="./images/linkedin.svg" alt="LinkedIn">
+                </a>
             </li>
         </ul>
-    </nav>
-</header>
-<div id="right-side">
-    <h1 id="sobre">Sobre mim</h1>
-    <p class="texto"><div>Desde muito jovem sempre tive interesse por computadores, por isso quando eu
-        tive oportunidade de escolher qual curso iria fazer
-        entrei no curso de <a id="link" href="https://www.ft.unicamp.br/pt-br/graduacao/cursos/tads">Ánalise e desenvolvimento de sistemas</a>,
-        hoje no 4º semestre de curso e estou em busca de um estágio para poder iniciar minha carreira na área</p>
-    <p class="texto">Meu principal interesse atualmente está voltado para a programação back-end, com ênfase em processamento de dados,
-        lógica de negócio, e na criação de sistemas eficientes e escaláveis.</p>
-    </div>
-    <p class="texto"><div id="experiencias"><h1>Experiências</h1>
-    <div class="experiencia">
-        <div><h3 style="width:7em;font-size: 1em;color:rgb(148,163,184)">2023 — 2024 </h3></div>
-        <div><h2>Estágio em Edificações</h2>As principais atribuições foram a criação de relátorios e planilhas utilizando
-            o excel, e a realização de modelagem e desenhos técnicos utilizando principalmente
-            o <a id="link" href="https://www.autodesk.com/br/products/autocad/">AutoCAD</a>
-            e o <a id="link" href="https://www.tekla.com/br">Tekla</a></p>
-        </div>
-    </div>
+    </header>
 
-    </div>
-    <div id="projetos">
-        <h1>Projetos</h1>
-        <div class="projeto" style="align-items: center;">
-            <a href="./CampoMinado/index.html">
-            <div style="margin-right: 1em;margin-left: 1em;">
-                <h3>Campo Minado</h3>
+    <main id="right-side">
+        <section id="sobre" class="section">
+            <h1 class="section-title">Sobre mim</h1>
+            <p class="texto">
+                Desenvolvedor Backend .NET Júnior com 1 ano de atuação em C#
+                (.NET Core / .NET Framework) e 1 ano de experiência prévia em
+                Engenharia de Qualidade. Atuo no desenvolvimento e integração de
+                <strong>APIs REST e SOAP</strong> com seguradoras, processamento
+                assíncrono com <strong>AWS SQS</strong>, jobs em background
+                (<strong>Hangfire</strong> e <strong>cron</strong>), testes unitários
+                (<strong>xUnit</strong>) e bancos relacionais (<strong>SQL Server</strong>
+                e <strong>PostgreSQL</strong> com Entity Framework Core).
+            </p>
+            <p class="texto">
+                Tenho sólida base em POO, SOLID e Clean Code, com vivência em
+                Scrum/Kanban, Git, pipelines de CI/CD e containers com Docker.
+                Experiência com deploy em nuvem (GCP) e interesse em Kubernetes e
+                observabilidade de aplicações.
+            </p>
+        </section>
+
+        <section id="experiencias" class="section">
+            <h1 class="section-title">Experiências</h1>
+
+            <div class="experiencia">
+                <div class="periodo">
+                    <h3>Fev 2026 — Dez 2026</h3>
+                </div>
+                <div class="detalhes">
+                    <h2>Desenvolvedor Backend / Web (C#/.NET)</h2>
+                    <p class="empresa">Kognit</p>
+                    <ul class="lista">
+                        <li>Desenvolvi e mantive serviços backend e integrações B2B em C# (.NET Core / .NET Framework), integrando de 10 a 20 APIs REST e SOAP com seguradoras e provedores de dados, com processamento assíncrono de cotações via AWS SQS e rotinas em background com Hangfire e cron.</li>
+                        <li>Implementei a API de histórico de cotações para auditoria e rastreabilidade de estados, com tratamento estruturado de exceções, logs e testes unitários (xUnit), e otimizei consultas em SQL Server via Entity Framework Core com expressões dinâmicas em tempo de execução.</li>
+                        <li>Atuei em equipe ágil (Scrum/Kanban) em novas funcionalidades e integrações fullstack (React/TypeScript), na análise de problemas técnicos com o time, em code reviews com Git e em ajustes de pipelines de CI/CD no Azure DevOps.</li>
+                    </ul>
+                </div>
             </div>
-            <div style="display: flex;">
-                <img src="images/campoMinado.png" style="width: 8em;height: 4.5em;margin-right: 1em;margin-top: 1em;margin-left: 1em">
-                <p> Esse projeto de programação WEB se baseia em uma implementação do jogo campo minado
-                com diversos recursos como a criação de usuário, a possibilidade de
-                escolher múltiplas dificuldades como também a inclusão de tempo limite
-                e por fim um quadro de recordes</p>
+
+            <div class="experiencia">
+                <div class="periodo">
+                    <h3>Fev 2025 — Fev 2026</h3>
+                </div>
+                <div class="detalhes">
+                    <h2>Estagiário em Engenharia de Qualidade (QA)</h2>
+                    <p class="empresa">Kognit</p>
+                    <ul class="lista">
+                        <li>Automatizei cerca de 30 casos de uso end-to-end (E2E) com Cypress e TypeScript, garantindo a confiabilidade de fluxos críticos como cadastro, cotações, permissões e importação de arquivos.</li>
+                        <li>Planejei ciclos de homologação e atuei com desenvolvedores na identificação de causas-raiz e na validação de correções, contribuindo para a estabilidade das entregas em produção.</li>
+                        <li>Fortaleci a cultura de qualidade, a rastreabilidade de defeitos e as boas práticas de engenharia, desempenho que resultou na efetivação para o time de desenvolvimento .NET.</li>
+                    </ul>
+                </div>
             </div>
+        </section>
+
+        <section id="projetos" class="section">
+            <h1 class="section-title">Projetos</h1>
+
+            <a class="projeto" href="./CampoMinado/index.html">
+                <div class="projeto-info">
+                    <h3>Campo Minado</h3>
+                    <p>Projeto de programação Web que implementa o jogo Campo Minado, com criação de usuário, múltiplas dificuldades, tempo limite e quadro de recordes.</p>
+                </div>
+                <div class="projeto-img">
+                    <img src="images/campoMinado.png" alt="Captura do projeto Campo Minado">
+                </div>
             </a>
-        </div>
-    </div>
-</div>
+
+            <div class="projeto-static">
+                <div class="projeto-info">
+                    <h3>Sistema de Anonimização LGPD</h3>
+                    <p>Projeto acadêmico — Prefeitura</p>
+                    <ul class="lista">
+                        <li>Aplicação backend e web com Node.js e Angular para proteção de dados sensíveis, com extração via OCR (Tesseract) e persistência em MongoDB.</li>
+                        <li>Containerizada com Docker e entregue por pipeline no GitLab CI/CD com deploy em nuvem na Google Cloud Platform (GCP).</li>
+                    </ul>
+                    <div class="tags">
+                        <span class="tag">Node.js</span>
+                        <span class="tag">Angular</span>
+                        <span class="tag">MongoDB</span>
+                        <span class="tag">Docker</span>
+                        <span class="tag">GCP</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="habilidades" class="section">
+            <h1 class="section-title">Habilidades Técnicas</h1>
+            <div class="skills">
+                <div class="skill-group">
+                    <h3>Backend &amp; Arquitetura</h3>
+                    <p>C#, .NET Core, .NET Framework, APIs RESTful, Web Services (SOAP), Processamento Assíncrono e Jobs em Background (Hangfire, cron), POO, SOLID, Clean Code, Design Patterns, noções de Microsserviços, Node.js.</p>
+                </div>
+                <div class="skill-group">
+                    <h3>Bancos de Dados</h3>
+                    <p>SQL Server, PostgreSQL, Entity Framework Core, Modelagem Relacional, Consultas SQL, MongoDB (NoSQL).</p>
+                </div>
+                <div class="skill-group">
+                    <h3>Qualidade &amp; Observabilidade</h3>
+                    <p>xUnit, Testes Unitários, Cypress, Testes E2E, Logs Estruturados, Monitoramento e Rastreabilidade.</p>
+                </div>
+                <div class="skill-group">
+                    <h3>Cloud, Containers &amp; DevOps</h3>
+                    <p>Docker, GCP (deploy via pipeline), AWS (SQS, S3), GitLab CI/CD, Azure DevOps, Git, noções de Kubernetes.</p>
+                </div>
+                <div class="skill-group">
+                    <h3>Práticas &amp; Frontend</h3>
+                    <p>Scrum, Kanban, Code Review, React (integração com APIs), Angular, TypeScript.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="certificacoes" class="section">
+            <h1 class="section-title">Certificações</h1>
+            <ul class="lista">
+                <li><strong>DevOps Foundations: CI/CD, Automation &amp; Cloud Deployment</strong> — Coursera (2026)</li>
+                <li><strong>Fundamentos em Teste de Software</strong> — TIC em Trilhas (2025)</li>
+            </ul>
+        </section>
+
+        <section id="formacao" class="section">
+            <h1 class="section-title">Formação &amp; Idiomas</h1>
+            <ul class="lista">
+                <li><strong>Tecnólogo em Análise e Desenvolvimento de Sistemas</strong> — UNICAMP (2023 – 2026)</li>
+                <li><strong>Idiomas:</strong> Português (Nativo) · Inglês (Avançado — leitura técnica, escrita e conversação)</li>
+            </ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
 </body>
-<script src="script.js"></script>
 </html>
